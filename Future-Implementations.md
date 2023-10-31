@@ -7,3 +7,5 @@
 # Bonus Features
 ## Search
 * Logged-in users can search for products they want to buy
+## Theme Color
+* Logged-in or logged-out users can change the theme of the site
