@@ -29,7 +29,7 @@
   * While on any page of the site:
      * I can log out of my account and be redirected to the home page.
         * So that I can easily log out to keep my information secure.
-1. Products
+## Products
 ### Create Product
 * As a logged in user, I want to be able to post new Products that a other users can look at
   * When I'm on the `/new-product` page:
@@ -50,7 +50,7 @@
   * When I'm on the `manage-products` page:
      * I can click "Delete" to permanently delete a Product I have posted
         * So that users can't leave bad reviews once they buy my Product
-2. Reviews
+##  Reviews
 ### Create Review
 * As a logged in user, I want to be able to post new Reviews that a other users can look at
   * When I click on a "Create" review button a modal will open up:
