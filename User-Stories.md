@@ -30,4 +30,44 @@
      * I can log out of my account and be redirected to the home page.
         * So that I can easily log out to keep my information secure.
 1. Products
-
+### Create Product
+* As a logged in user, I want to be able to post new Products that a other users can look at
+  * When I'm on the `/new-product` page:
+     * I can fill out and submit a new Product
+        * So that others can look at and buy my product to use
+### Viewing Products
+* As a logged in or logged out user, I want to be able to view a selection of Products that I may want to buy
+  * When I'm on the `/products` page:
+     * I can view sections/categories of products that I am interested in
+        * So that I can look for the type of product that I want
+### Updating Products 
+* As a logged in user, I want to be able to edit my Products by clicking an Edit button associated with the Product
+  * when I'm on the `manage-products` page:
+     * I can click "Edit" to make changes to Products I have posted
+        * So that I can fix any errors I make in my Products (or when I need to lower the price because no one will buy my Product)
+### Deleting Products
+* As a logged in user, I want to be able to delete my Products by clicking a "Delete" button associated with the Product
+  * When I'm on the `manage-products` page:
+     * I can click "Delete" to permanently delete a Product I have posted
+        * So that users can't leave bad reviews once they buy my Product
+2. Reviews
+### Create Review
+* As a logged in user, I want to be able to post new Reviews that a other users can look at
+  * When I click on a "Create" review button a modal will open up:
+     * I can fill out and submit a new Review for that Product
+        * So that others can see how bad the Product is and shouldn't buy it
+### Viewing Reviews
+* As a logged in or logged out user, I want to be able to view a list of Reviews for a Product
+  * When I'm on the `/categories/:categoryid/:id` page:
+     * I can view a list of Reviews for that product
+        * So that I can see how good a Product is before I buy it
+### Updating Reviews
+* As a logged in user, I want to be able to edit my Reviews by clicking an Edit button associated with the Review
+  * when I'm on the `/categories/:categoryid/:id` page:
+     * I can click "Edit" to make changes to Reviews I have posted
+        * So that I can fix any errors I make in my Reviews 
+### Deleting Reviews
+* As a logged in user, I want to be able to delete my Reviews by clicking a "Delete" button associated with the Review
+  * When I'm on the `/categories/:categoryid/:id` page:
+     * I can click "Delete" to permanently delete a Review I have posted
+        
